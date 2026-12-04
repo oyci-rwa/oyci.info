@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-03T17:43:39Z",
+  "updated_at": "2026-12-04T12:30:04Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
+    {
+      "id": "2128821315448545706",
+      "text": "Coffee start to the day. What's your morning gonto https://t.co/bb3PnyGCda",
+      "created_at": "Fri Dec 04 11:58:47 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2128821315448545706",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 3
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYsXs4mXkAEenqj.jpg",
+          "video_url": null
+        }
+      ]
+    },
     {
       "id": "2128480951688745212",
       "text": "Some photos from floodsgiving.   Theses photos are from a city who's name means great marsh.\nEveryone is okay and that's the most important part https://t.co/hrXATmaMcE",
@@ -14,7 +33,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 22
+        "view_count": 24
       },
       "media": [
         {
