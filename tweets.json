@@ -1,20 +1,59 @@
 {
-  "updated_at": "2026-12-07T21:17:15Z",
+  "updated_at": "2026-12-09T22:59:16Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
     {
+      "id": "2130777156435181754",
+      "text": "25% of $OYCI supply (250M) is staked in the Oyster Cage Initiative DAO with a 365 day unstaking period.\n\nOysters take years to grow. No shortcuts, no quick exits. We're built the same way 🦪\n\nVerify it: https://daodao.zone/dao/cosmos1p32e6pgjtpzst2j4jvned3lklfy8ghcnw2r3w08crh80m066qm6qsex78c\n\n@injective @ericinjective @albertchon @DA0_DA0 @cosmoshub",
+      "created_at": "Wed Dec 09 21:30:36 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2130777156435181754",
+      "metrics": {
+        "like_count": 2,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 21
+      },
+      "media": []
+    },
+    {
+      "id": "2130720441157161156",
+      "text": "Tokenized everything is coming. Treasuries, deposits, money market funds... why not oyster harvests too?? 🦪 Head down hands moving\n\n@injective @ericinjective @RWA_xyz @centrifuge",
+      "created_at": "Wed Dec 09 17:45:14 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2130720441157161156",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 27
+      },
+      "media": []
+    },
+    {
+      "id": "2130650017379528754",
+      "text": "Arguably the best show on X\nhttps://x.com/i/spaces/1vyQrNdYEZqbRY",
+      "created_at": "Wed Dec 09 13:05:24 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2130650017379528754",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 27
+      },
+      "media": []
+    },
+    {
       "id": "2128821315448545706",
       "text": "Coffee start to the day. What's your morning gonto https://t.co/bb3PnyGCda",
       "created_at": "Fri Dec 04 11:58:47 +0000 2026",
       "url": "https://x.com/0yst3rs/status/2128821315448545706",
       "metrics": {
-        "like_count": 0,
+        "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 22
+        "view_count": 42
       },
       "media": [
         {
@@ -30,10 +69,10 @@
       "created_at": "Thu Dec 03 13:26:18 +0000 2026",
       "url": "https://x.com/0yst3rs/status/2128480951688745212",
       "metrics": {
-        "like_count": 1,
+        "like_count": 2,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 27
+        "view_count": 35
       },
       "media": [
         {
@@ -69,10 +108,10 @@
       "created_at": "Tue Nov 24 13:25:40 +0000 2026",
       "url": "https://x.com/0yst3rs/status/2125219298771718387",
       "metrics": {
-        "like_count": 0,
+        "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 28
+        "view_count": 33
       },
       "media": [
         {
@@ -93,10 +132,10 @@
       "created_at": "Mon Nov 09 17:33:08 +0000 2026",
       "url": "https://x.com/0yst3rs/status/2119845758664839445",
       "metrics": {
-        "like_count": 2,
+        "like_count": 3,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 37
+        "view_count": 41
       },
       "media": [
         {
@@ -126,7 +165,7 @@
       "url": "https://x.com/0yst3rs/status/2118375413604864361",
       "metrics": {
         "like_count": 0,
-        "retweet_count": 513,
+        "retweet_count": 512,
         "reply_count": 0,
         "view_count": 4
       },
@@ -154,7 +193,7 @@
         "like_count": 2,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 80
+        "view_count": 82
       },
       "media": [
         {
@@ -173,7 +212,7 @@
         "like_count": 4,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 60
+        "view_count": 61
       },
       "media": [
         {
@@ -192,7 +231,7 @@
         "like_count": 4,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 32
+        "view_count": 33
       },
       "media": [
         {
@@ -211,7 +250,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 38
+        "view_count": 39
       },
       "media": []
     },
@@ -224,7 +263,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 42
+        "view_count": 43
       },
       "media": [
         {
@@ -243,7 +282,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 42
+        "view_count": 43
       },
       "media": []
     },
@@ -256,7 +295,7 @@
         "like_count": 8,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 177
+        "view_count": 178
       },
       "media": [
         {
@@ -320,44 +359,6 @@
           "type": "photo",
           "url": "https://pbs.twimg.com/media/HTjLnEDWYAAFu8W.jpg",
           "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2105244067411931626",
-      "text": "How it's starts https://t.co/CQXvdqsay0",
-      "created_at": "Wed Sep 30 10:31:13 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2105244067411931626",
-      "metrics": {
-        "like_count": 4,
-        "retweet_count": 0,
-        "reply_count": 0,
-        "view_count": 47
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HTdUT7sWoAAbULL.jpg",
-          "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2104572390306906320",
-      "text": "There is no other dev like the one cooking for $oyci\n\nCant claude these puppies on the deck\n@ericinjective @injective https://t.co/fYhlgNl634",
-      "created_at": "Mon Sep 28 14:02:13 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2104572390306906320",
-      "metrics": {
-        "like_count": 7,
-        "retweet_count": 3,
-        "reply_count": 2,
-        "view_count": 159
-      },
-      "media": [
-        {
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2104572362297364480/img/KyfiAYCo56jDurdq.jpg",
-          "video_url": "https://video.twimg.com/amplify_video/2104572362297364480/vid/avc1/720x1280/aHw2jWEfzq2qMEbO.mp4?tag=29"
         }
       ]
     }
