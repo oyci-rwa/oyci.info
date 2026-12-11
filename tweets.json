@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-10T12:32:23Z",
+  "updated_at": "2026-12-11T07:53:14Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
+    {
+      "id": "2131111221982122063",
+      "text": "Why don't oysters share their pearls? Because they're shellfish 🦪",
+      "created_at": "Thu Dec 10 19:38:04 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2131111221982122063",
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 17
+      },
+      "media": []
+    },
     {
       "id": "2130777156435181754",
       "text": "25% of $OYCI supply (250M) is staked in the Oyster Cage Initiative DAO with a 365 day unstaking period.\n\nOysters take years to grow. No shortcuts, no quick exits. We're built the same way 🦪\n\nVerify it: https://daodao.zone/dao/cosmos1p32e6pgjtpzst2j4jvned3lklfy8ghcnw2r3w08crh80m066qm6qsex78c\n\n@injective @ericinjective @albertchon @DA0_DA0 @cosmoshub",
@@ -14,7 +27,7 @@
         "like_count": 3,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 57
+        "view_count": 61
       },
       "media": []
     },
@@ -27,7 +40,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 35
+        "view_count": 40
       },
       "media": []
     },
@@ -53,7 +66,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 45
+        "view_count": 50
       },
       "media": [
         {
@@ -72,7 +85,7 @@
         "like_count": 2,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 35
+        "view_count": 36
       },
       "media": [
         {
@@ -339,25 +352,6 @@
         {
           "type": "photo",
           "url": "https://pbs.twimg.com/media/HT875d1WQAAJ8LU.jpg",
-          "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2105656700892074218",
-      "text": "$Oyci has the best farms around in my opinion.  \nNon inflation based.\n$Injective rises so will the value of some of the farms...  Oyci price down?? The usdc farm apr rises.\n  We are masters of both ebb and flow \n@injective @ericinjective @FourPillarsFP https://t.co/j5z79wd6v9",
-      "created_at": "Thu Oct 01 13:50:53 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2105656700892074218",
-      "metrics": {
-        "like_count": 4,
-        "retweet_count": 0,
-        "reply_count": 2,
-        "view_count": 183
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HTjLnEDWYAAFu8W.jpg",
           "video_url": null
         }
       ]
