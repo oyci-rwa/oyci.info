@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:53:14Z",
+  "updated_at": "2026-12-12T23:36:18Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
@@ -14,7 +14,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 17
+        "view_count": 22
       },
       "media": []
     },
@@ -27,7 +27,7 @@
         "like_count": 3,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 61
+        "view_count": 66
       },
       "media": []
     },
@@ -40,7 +40,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 40
+        "view_count": 43
       },
       "media": []
     },
@@ -53,7 +53,7 @@
         "like_count": 0,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 28
+        "view_count": 29
       },
       "media": []
     },
@@ -66,7 +66,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 50
+        "view_count": 56
       },
       "media": [
         {
@@ -212,7 +212,7 @@
         {
           "type": "video",
           "url": "https://pbs.twimg.com/amplify_video_thumb/2112862381801873408/img/9QUm_tL1pY09O3v3.jpg",
-          "video_url": "https://video.twimg.com/amplify_video/2112862381801873408/vid/avc1/576x1024/A96FcMVMlokwiAgN.mp4?tag=29"
+          "video_url": "https://video.twimg.com/amplify_video/2112862381801873408/vid/avc1/576x1024/A96FcMVMlokwiAgN.mp4"
         }
       ]
     },
@@ -250,7 +250,7 @@
         {
           "type": "video",
           "url": "https://pbs.twimg.com/amplify_video_thumb/2109960949419425792/img/cIQsUvp9FuFpmbTO.jpg",
-          "video_url": "https://video.twimg.com/amplify_video/2109960949419425792/vid/avc1/720x1280/8YQk00dZW1d_PFLT.mp4?tag=29"
+          "video_url": "https://video.twimg.com/amplify_video/2109960949419425792/vid/avc1/720x1280/8YQk00dZW1d_PFLT.mp4"
         }
       ]
     },
