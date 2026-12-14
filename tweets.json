@@ -1,10 +1,36 @@
 {
-  "updated_at": "2026-12-13T11:13:46Z",
+  "updated_at": "2026-12-14T06:00:03Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
+    {
+      "id": "2132300647168954503",
+      "text": "RT @illustriousPRMR: Gutted to be posting this. Some of our v1 CLMM pools were exploited, and I'm sorry to everyone affected.\n\nIf you're st…",
+      "created_at": "Mon Dec 14 02:24:25 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2132300647168954503",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 2,
+        "reply_count": 0,
+        "view_count": 2
+      },
+      "media": []
+    },
+    {
+      "id": "2132184771161645518",
+      "text": "Injective's v1.21.1 upgrade vote wraps up Dec 14. Good week to be building onchain 🥷🦪 $oyci @injective @ericinjective @albertchon @DA0_DA0",
+      "created_at": "Sun Dec 13 18:43:58 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2132184771161645518",
+      "metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "view_count": 27
+      },
+      "media": []
+    },
     {
       "id": "2131111221982122063",
       "text": "Why don't oysters share their pearls? Because they're shellfish 🦪",
@@ -14,7 +40,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 22
+        "view_count": 25
       },
       "media": []
     },
@@ -27,7 +53,7 @@
         "like_count": 3,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 67
+        "view_count": 68
       },
       "media": []
     },
@@ -314,44 +340,6 @@
         {
           "type": "photo",
           "url": "https://pbs.twimg.com/media/HUGlDICXsAAl6eb.jpg",
-          "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2107763890071257208",
-      "text": "RT @MB14H0110: me when I thought they changed $INJ to $INJC: https://t.co/d0ZFtbYZXM",
-      "created_at": "Wed Oct 07 09:24:06 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2107763890071257208",
-      "metrics": {
-        "like_count": 0,
-        "retweet_count": 3,
-        "reply_count": 0,
-        "view_count": 3
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HT7bAhgWMAA0uKo.jpg",
-          "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2107469022589596140",
-      "text": "Little Tuesday pile https://t.co/m4vaaHBOjB",
-      "created_at": "Tue Oct 06 13:52:24 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2107469022589596140",
-      "metrics": {
-        "like_count": 3,
-        "retweet_count": 1,
-        "reply_count": 1,
-        "view_count": 91
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HT875d1WQAAJ8LU.jpg",
           "video_url": null
         }
       ]
