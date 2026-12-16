@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-16T03:22:59Z",
+  "updated_at": "2026-12-16T18:35:17Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
+    {
+      "id": "2133251231116370051",
+      "text": "RT @MrBeast: Ok two truths and a lie :)\n\n1.) BEAST GAMES WORLD CHAMPIONS IS OUT NOW ON PRIME VIDEO!!\n2.) I have rizz\n3.) I’m giving someone…",
+      "created_at": "Wed Dec 16 17:21:42 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2133251231116370051",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 117317,
+        "reply_count": 0,
+        "view_count": 1
+      },
+      "media": []
+    },
     {
       "id": "2132300647168954503",
       "text": "RT @illustriousPRMR: Gutted to be posting this. Some of our v1 CLMM pools were exploited, and I'm sorry to everyone affected.\n\nIf you're st…",
@@ -27,7 +40,7 @@
         "like_count": 1,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 39
+        "view_count": 41
       },
       "media": []
     },
@@ -40,7 +53,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 26
+        "view_count": 28
       },
       "media": []
     },
@@ -53,7 +66,7 @@
         "like_count": 3,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 69
+        "view_count": 71
       },
       "media": []
     },
@@ -92,7 +105,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 62
+        "view_count": 63
       },
       "media": [
         {
@@ -324,25 +337,6 @@
         "view_count": 43
       },
       "media": []
-    },
-    {
-      "id": "2108147577245909363",
-      "text": "The $oyci farms on @ChoiceXchange  seemed to have the most motion.  \n\nRwa commerical fishing operation based in Virginia \n\n@injective @ericinjective https://t.co/uQcH8ppNSP",
-      "created_at": "Thu Oct 08 10:48:44 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2108147577245909363",
-      "metrics": {
-        "like_count": 8,
-        "retweet_count": 1,
-        "reply_count": 0,
-        "view_count": 178
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HUGlDICXsAAl6eb.jpg",
-          "video_url": null
-        }
-      ]
     }
   ]
 }
