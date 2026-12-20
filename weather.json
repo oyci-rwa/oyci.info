@@ -1,49 +1,23 @@
 {
-  "updated_at": "2026-12-19T09:44:46Z",
+  "updated_at": "2026-12-20T09:49:20Z",
   "location": {
     "name": "Menchville",
     "region": "Virginia",
     "grid": "AKQ 81,60"
   },
   "elevation_m": 0.9144,
-  "forecast_generated": "2026-12-19T09:44:46+00:00",
+  "forecast_generated": "2026-12-20T09:49:20+00:00",
   "periods": [
     {
       "name": "Overnight",
-      "start": "2026-12-19T04:00:00-05:00",
-      "end": "2026-12-19T06:00:00-05:00",
-      "temperature": 37,
-      "temperature_unit": "F",
-      "wind_speed": "8 mph",
-      "wind_direction": "N",
-      "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a low around 37. North wind around 8 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-      "is_daytime": false
-    },
-    {
-      "name": "Saturday",
-      "start": "2026-12-19T06:00:00-05:00",
-      "end": "2026-12-19T18:00:00-05:00",
-      "temperature": 46,
-      "temperature_unit": "F",
-      "wind_speed": "8 to 12 mph",
-      "wind_direction": "N",
-      "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a high near 46. North wind 8 to 12 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-      "is_daytime": true
-    },
-    {
-      "name": "Saturday Night",
-      "start": "2026-12-19T18:00:00-05:00",
+      "start": "2026-12-20T04:00:00-05:00",
       "end": "2026-12-20T06:00:00-05:00",
-      "temperature": 29,
+      "temperature": 28,
       "temperature_unit": "F",
-      "wind_speed": "9 mph",
+      "wind_speed": "7 mph",
       "wind_direction": "NW",
       "short_forecast": "Mostly Clear",
-      "detailed_forecast": "Mostly clear, with a low around 29. Northwest wind around 9 mph.",
+      "detailed_forecast": "Mostly clear, with a low around 28. Northwest wind around 7 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
       "is_daytime": false
     },
@@ -58,6 +32,32 @@
       "short_forecast": "Sunny",
       "detailed_forecast": "Sunny, with a high near 51. West wind 6 to 10 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+      "is_daytime": true
+    },
+    {
+      "name": "Sunday Night",
+      "start": "2026-12-20T18:00:00-05:00",
+      "end": "2026-12-21T06:00:00-05:00",
+      "temperature": 40,
+      "temperature_unit": "F",
+      "wind_speed": "9 to 14 mph",
+      "wind_direction": "SW",
+      "short_forecast": "Mostly Clear",
+      "detailed_forecast": "Mostly clear, with a low around 40. Southwest wind 9 to 14 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+      "is_daytime": false
+    },
+    {
+      "name": "Monday",
+      "start": "2026-12-21T06:00:00-05:00",
+      "end": "2026-12-21T18:00:00-05:00",
+      "temperature": 59,
+      "temperature_unit": "F",
+      "wind_speed": "5 to 13 mph",
+      "wind_direction": "W",
+      "short_forecast": "Sunny",
+      "detailed_forecast": "Sunny, with a high near 59. West wind 5 to 13 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
       "is_daytime": true
     }
   ]
