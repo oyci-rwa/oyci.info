@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-21T03:37:27Z",
+  "updated_at": "2026-12-21T17:28:30Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
   },
   "tweets": [
+    {
+      "id": "2135016680833102331",
+      "text": "Found a motor with fresh engine and transmission rebuilds. Hasn't been started in 2+ years.   A good battery and a squirt of ether and off she goes.   One of the best ever built... And the best at that time @DieselProMiami @TruckerDanUSA  @ericinjective  @injective",
+      "created_at": "Mon Dec 21 14:16:58 +0000 2026",
+      "url": "https://x.com/0yst3rs/status/2135016680833102331",
+      "metrics": {
+        "like_count": 0,
+        "retweet_count": 0,
+        "reply_count": 1,
+        "view_count": 20
+      },
+      "media": []
+    },
     {
       "id": "2133251231116370051",
       "text": "RT @MrBeast: Ok two truths and a lie :)\n\n1.) BEAST GAMES WORLD CHAMPIONS IS OUT NOW ON PRIME VIDEO!!\n2.) I have rizz\n3.) I’m giving someone…",
@@ -12,7 +25,7 @@
       "url": "https://x.com/0yst3rs/status/2133251231116370051",
       "metrics": {
         "like_count": 0,
-        "retweet_count": 220928,
+        "retweet_count": 221071,
         "reply_count": 0,
         "view_count": 2
       },
@@ -40,7 +53,7 @@
         "like_count": 1,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 48
+        "view_count": 51
       },
       "media": []
     },
@@ -53,7 +66,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 31
+        "view_count": 33
       },
       "media": []
     },
@@ -66,7 +79,7 @@
         "like_count": 3,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 74
+        "view_count": 76
       },
       "media": []
     },
@@ -303,38 +316,6 @@
         "retweet_count": 0,
         "reply_count": 0,
         "view_count": 39
-      },
-      "media": []
-    },
-    {
-      "id": "2108601468508836201",
-      "text": "Guess the number of bushels and win a prize https://t.co/sbxSumtyK3",
-      "created_at": "Fri Oct 09 16:52:20 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2108601468508836201",
-      "metrics": {
-        "like_count": 1,
-        "retweet_count": 0,
-        "reply_count": 0,
-        "view_count": 43
-      },
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HUNB2MlWsAAhKr4.jpg",
-          "video_url": null
-        }
-      ]
-    },
-    {
-      "id": "2108572151334711610",
-      "text": "The world is your oyster!\n\nhttps://x.com/i/spaces/1MJgNbXPaDyGL",
-      "created_at": "Fri Oct 09 14:55:50 +0000 2026",
-      "url": "https://x.com/0yst3rs/status/2108572151334711610",
-      "metrics": {
-        "like_count": 1,
-        "retweet_count": 0,
-        "reply_count": 1,
-        "view_count": 43
       },
       "media": []
     }
