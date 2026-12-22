@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:28:30Z",
+  "updated_at": "2026-12-22T05:10:11Z",
   "user": {
     "name": "Oyster Cage Initiative",
     "username": "0yst3rs"
@@ -11,10 +11,10 @@
       "created_at": "Mon Dec 21 14:16:58 +0000 2026",
       "url": "https://x.com/0yst3rs/status/2135016680833102331",
       "metrics": {
-        "like_count": 0,
+        "like_count": 1,
         "retweet_count": 0,
         "reply_count": 1,
-        "view_count": 20
+        "view_count": 30
       },
       "media": []
     },
@@ -25,7 +25,7 @@
       "url": "https://x.com/0yst3rs/status/2133251231116370051",
       "metrics": {
         "like_count": 0,
-        "retweet_count": 221071,
+        "retweet_count": 221123,
         "reply_count": 0,
         "view_count": 2
       },
@@ -53,7 +53,7 @@
         "like_count": 1,
         "retweet_count": 1,
         "reply_count": 0,
-        "view_count": 51
+        "view_count": 52
       },
       "media": []
     },
@@ -66,7 +66,7 @@
         "like_count": 1,
         "retweet_count": 0,
         "reply_count": 0,
-        "view_count": 33
+        "view_count": 34
       },
       "media": []
     },
